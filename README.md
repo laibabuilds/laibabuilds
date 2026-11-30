@@ -367,3 +367,11 @@ I'm always happy to connect with people who love technology, learning, and build
 **MADE WITH CURIOSITY • POWERED BY CONSISTENCY**
 
 </div>
+
+---
+
+## 🐍 My GitHub Contributions
+
+![Snake animation](https://raw.githubusercontent.com/laiba-builds/laiba-builds/output/github-contribution-grid-snake.svg)
+
+![Snake animation Dark](https://raw.githubusercontent.com/laiba-builds/laiba-builds/output/github-contribution-grid-snake-dark.svg)
