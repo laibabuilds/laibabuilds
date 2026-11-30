@@ -302,20 +302,7 @@ Exploring containers and learning the fundamentals of Docker.
 
 <table width="100%">
 <tr>
-<td width="100%" valign="top">
-
-### 🏦 Elite Trust Bank
-
-**Python | Console-Based Banking Management System**
-
-A console-based banking project focused on customer account management and banking operations.
-
-**Features**
-- Account creation and customer login
-- Balance checking
-- Deposit and withdrawal
-- Transaction statement
-- Additional banking features
+<td width="100%" valign="t
 
 <sub>Repository link will be added when the project is published.</sub>
 
