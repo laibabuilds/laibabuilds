@@ -1,377 +1,260 @@
+&#x20;\<div align="center">
 
-<!-- =====================================================
-     LAIBA SHAHZADI | GITHUB PROFILE README
-     ===================================================== -->
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:080D18,50:17243A,100:42617F&height=220&section=header&text=LAIBA%20SHAHZADI&fontSize=48&fontColor=EAF2FC&fontAlignY=38&desc=ASPIRING%20SOFTWARE%20DEVELOPER&descSize=17&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:080D18,50:17243A,100:42617F\&height=220\&section=header\&text=LAIBA%20SHAHZADI\&fontSize=48\&fontColor=EAF2FC\&fontAlignY=38\&desc=ASPIRING%20SOFTWARE%20DEVELOPER\&descSize=17\&descAlignY=60\&animation=fadeIn)"/>
 
-<div align="center">
+\<br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:17151B,50:30232B,100:9B5364&height=190&section=header&text=LAIBA%20SHAHZADI&fontSize=48&fontColor=F8E9E9&fontAlignY=42&desc=ASPIRING%20SOFTWARE%20DEVELOPER&descSize=17&descAlignY=68&animation=fadeIn"/>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=9BB9D8&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=17\&duration=3000\&pause=1000\&color=9BB9D8\&center=true\&vCenter=true\&width=650\&lines=Hello%2C+World!+I)'m+Laiba+%F0%9F%91%8B;Computer+Science+Student;Frontend+Developer;Python+%7C+React.js+%7C+Docker;Building+Ideas+Into+Reality."/>
 
-<br/>
+\<br/>\<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=E6A9B5&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I'm+Laiba+%F0%9F%91%8B;Computer+Science+Student;Web+Development+%7C+DevOps;Learning+Python+%26+Docker;Turning+Curiosity+Into+Code." />
+\<img src="[https://img.shields.io/badge/ROLE-Aspiring%20Software%20Developer-263A55?style=for-the-badge&labelColor=101827](https://img.shields.io/badge/ROLE-Aspiring%20Software%20Developer-263A55?style=for-the-badge\&labelColor=101827)"/> \<img src="[https://img.shields.io/badge/FOCUS-Web%20Development-344D6B?style=for-the-badge&labelColor=101827](https://img.shields.io/badge/FOCUS-Web%20Development-344D6B?style=for-the-badge\&labelColor=101827)"/> \<img src="[https://img.shields.io/badge/MINDSET-Always%20Building-526F91?style=for-the-badge&labelColor=101827](https://img.shields.io/badge/MINDSET-Always%20Building-526F91?style=for-the-badge\&labelColor=101827)"/>
 
-<br/><br/>
+\<br/>\<br/>
 
-<img src="https://img.shields.io/badge/CS%20STUDENT-5th%20Semester-9B5364?style=for-the-badge&labelColor=211B22"/>
-<img src="https://img.shields.io/badge/STATUS-Always%20Learning-D9A0AC?style=for-the-badge&labelColor=211B22"/>
-<img src="https://img.shields.io/badge/FOCUS-Web%20%26%20DevOps-9B5364?style=for-the-badge&labelColor=211B22"/>
+\<a href="[https://github.com/laibabuilds](https://github.com/laibabuilds)">
+\<img src="[https://komarev.com/ghpvc/?username=laibabuilds&label=PROFILE%20VIEWS&color=526F91&style=flat-square](https://komarev.com/ghpvc/?username=laibabuilds\&label=PROFILE%20VIEWS\&color=526F91\&style=flat-square)"/>
+\</a>
 
-</div>
-
-<br/>
-
-<!-- ================= PROFILE DASHBOARD ================= -->
-
-<h2 align="center">╭・DEVELOPER PROFILE DASHBOARD・╮</h2>
-
-<table align="center" width="100%">
-<tr>
-<td width="55%" valign="top">
-
-### 👩🏻‍💻 Identity
-
-```yaml
-Name: Laiba Shahzadi
-Username: laibabuilds
-Role: Aspiring Software Developer
-Education: BS Computer Science
-Semester: 5th
-Interests:
-  - Web Development
-  - Software Development
-  - DevOps
-Mindset: Learn. Build. Improve.
-```
-
-</td>
-<td width="45%" valign="top">
-
-### 🖥️ System Information
-
-```text
-┌──────────────────────────┐
-│  DEVELOPER STATUS        │
-├──────────────────────────┤
-│  HTML / CSS / JS   READY │
-│  Python            LEARN │
-│  Docker            LEARN │
-│  Linux             STUDY │
-│  AWS               STUDY │
-│  Networking        STUDY │
-└──────────────────────────┘
-```
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-**CURRENT MISSION**
-
-`Building knowledge` ・ `Writing code` ・ `Creating projects`
-
-</div>
+\</div>
 
 ---
 
-<!-- ================= ABOUT ME ================= -->
+\<h2 align="center">01 — ABOUT ME\</h2>
 
-<h2 align="center">✦ INSIDE MY WORLD ✦</h2>
+\<table>
+\<tr>
+\<td width="65%" valign="top">
 
-<table width="100%">
-<tr>
-<td width="65%" valign="top">
+### Hello, I'm Laiba!
 
-### A little about me
+I'm a Computer Science student and aspiring software developer passionate about technology, programming, and building meaningful digital experiences.
 
-Hey! I'm Laiba, a Computer Science student who enjoys exploring technology and learning how software works.
+My journey started with web development, where I explored the fundamentals of creating websites and interactive interfaces. Since then, I've expanded my knowledge into Python programming, React.js, Docker, and development tools.
 
-I'm interested in creating things with code, understanding how systems work, and developing practical technical skills.
+I enjoy experimenting with new technologies, solving problems through code, and transforming ideas into practical projects.
 
-My journey started with web technologies, and I'm now exploring programming, Linux, automation, and DevOps tools.
+I'm continuously working to strengthen my technical foundation and grow as a developer.
 
-I believe in learning by doing, improving through practice, and building something meaningful along the way.
+\</td> \<td width="35%" align="center" valign="middle">
 
-</td>
-<td width="35%" align="center" valign="middle">
+\<img src="[https://skillicons.dev/icons?i=python,react,docker&theme=dark](https://skillicons.dev/icons?i=python,react,docker\&theme=dark)" width="180"/>
 
-<img src="https://img.shields.io/badge/CURIOSITY-ON-9B5364?style=for-the-badge"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/CREATIVITY-ON-D9A0AC?style=for-the-badge"/>
-<br/><br/>
-<img src="https://img.shields.io/badge/GROWTH-ALWAYS-9B5364?style=for-the-badge"/>
+\<br/>\<br/>
 
-</td>
-</tr>
-</table>
+**LEARN**
 
----
+**BUILD**
 
-<!-- ================= EXPERTISE ================= -->
+**EVOLVE**
 
-<h2 align="center">◈ AREAS OF INTEREST & EXPERTISE ◈</h2>
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 Web Development
-
-- HTML
-- CSS
-- JavaScript
-- Building web interfaces
-
-</td>
-<td width="50%" valign="top">
-
-### ⚙️ DevOps & Systems
-
-- Linux fundamentals
-- Shell scripting
-- Docker — learning
-- Development workflows
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🐍 Programming
-
-- Python — currently learning
-- Problem-solving practice
-- Programming fundamentals
-
-</td>
-<td width="50%" valign="top">
-
-### ☁️ Technical Foundations
-
-- AWS fundamentals
-- Networking concepts
-- Computer Science foundations
-
-</td>
-</tr>
-</table>
+\</td> \</tr> \</table>
 
 ---
 
-<!-- ================= LEARNING JOURNEY ================= -->
+\<h2 align="center">02 — DEVELOPER SNAPSHOT\</h2>
 
-<h2 align="center">✧ THE LEARNING JOURNEY ✧</h2>
+\<div align="center">
 
-<div align="center">
+| CATEGORY              | DETAILS                                        |
+| :-------------------- | :--------------------------------------------- |
+| Name                  | Laiba Shahzadi                                 |
+| GitHub                | [@laibabuilds](https://github.com/laibabuilds) |
+| Education             | BS Computer Science                            |
+| Current Semester      | 5th                                            |
+| Professional Identity | Aspiring Software Developer                    |
+| Development Interests | Web & Software Development                     |
+| Programming           | Python, JavaScript                             |
+| Frontend              | HTML, CSS, React.js                            |
+| DevOps                | Docker, Shell Scripting                        |
+| Tools                 | Git, GitHub, VS Code, PyCharm                  |
 
-| TECHNOLOGY / AREA | MY JOURNEY |
-|:---|:---|
-| HTML | Studied |
-| CSS | Studied |
-| JavaScript | Studied |
-| Linux | Studied |
-| Shell Scripting | Studied |
-| AWS Fundamentals | Studied |
-| Networking Concepts | Studied |
-| Python | Currently Learning |
-| Docker | Currently Learning |
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/NEXT%20CHAPTER-PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/NEXT%20CHAPTER-DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-
-</div>
+\</div>
 
 ---
 
-<!-- ================= TECH STACK ================= -->
+\<h2 align="center">03 — TECHNOLOGY STACK\</h2>
 
-<h2 align="center">⚡ TECHNOLOGY STACK ⚡</h2>
+\<p align="center">Technologies and tools I've explored and worked with throughout my development journey.\</p>
 
-<h3 align="center">01 — Web Technologies</h3>
+\<h3 align="center">◈ Frontend Development\</h3>
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
-</div>
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=html,css,js,react&theme=dark](https://skillicons.dev/icons?i=html,css,js,react\&theme=dark)"/>
+\</p>
 
-<h3 align="center">02 — Programming</h3>
+\<h3 align="center">◈ Programming\</h3>
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=python&theme=dark"/>
-</div>
+\<p align="center"> \<img src="[https://skillicons.dev/icons?i=python&theme=dark](https://skillicons.dev/icons?i=python\&theme=dark)"/> \</p>
 
-<h3 align="center">03 — DevOps & Tools</h3>
+\<h3 align="center">◈ DevOps & Cloud\</h3>
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=linux,bash,docker&theme=dark"/>
-</div>
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=docker,bash,aws&theme=dark](https://skillicons.dev/icons?i=docker,bash,aws\&theme=dark)"/>
+\</p>
 
-<h3 align="center">04 — AWS Fundamentals</h3>
+\<h3 align="center">◈ Development Tools\</h3>
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=aws&theme=dark"/>
-</div>
+\<p align="center">
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,pycharm&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,pycharm\&theme=dark)"/>
+\</p>
 
 ---
 
-<!-- ================= CURRENTLY EXPLORING ================= -->
+\<h2 align="center">04 — KNOWLEDGE & LEARNING JOURNEY\</h2>
 
-<h2 align="center">⌁ CURRENTLY EXPLORING ⌁</h2>
+\<table width="100%"> \<tr> \<th align="left">TECHNOLOGY\</th> \<th align="left">STATUS\</th> \</tr> \<tr> \<td>HTML & CSS\</td> \<td>Studied and Practiced\</td> \</tr> \<tr> \<td>JavaScript\</td> \<td>Studied and Practiced\</td> \</tr> \<tr> \<td>Python\</td> \<td>Completed — Basic to Advanced Learning\</td> \</tr> \<tr> \<td>React.js\</td> \<td>Learned and Practiced\</td> \</tr> \<tr> \<td>Docker\</td> \<td>Completed — Fundamentals and Hands-on Practice\</td> \</tr> \<tr> \<td>Shell Scripting\</td> \<td>Studied and Practiced\</td> \</tr> \<tr> \<td>AWS\</td> \<td>Explored Fundamentals\</td> \</tr> \<tr> \<td>Git & GitHub\</td> \<td>Studied and Used for Version Control\</td> \</tr> \</table>
 
-<table width="100%">
-<tr>
-<td align="center" width="50%">
+\<div align="center">
 
-<img src="https://skillicons.dev/icons?i=python&theme=dark" width="55"/>
+\<br/>
 
-### Python
+\<img src="[https://img.shields.io/badge/PYTHON-COMPLETED-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/PYTHON-COMPLETED-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/DOCKER-COMPLETED-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/DOCKER-COMPLETED-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)"/>
 
-Learning programming concepts and developing practical coding skills.
-
-<img src="https://img.shields.io/badge/LEARNING-IN%20PROGRESS-3776AB?style=flat-square"/>
-
-</td>
-<td align="center" width="50%">
-
-<img src="https://skillicons.dev/icons?i=docker&theme=dark" width="55"/>
-
-### Docker
-
-Exploring containers and learning the fundamentals of Docker.
-
-<img src="https://img.shields.io/badge/LEARNING-IN%20PROGRESS-2496ED?style=flat-square"/>
-
-</td>
-</tr>
-</table>
+\</div>
 
 ---
 
-<!-- ================= GITHUB STATISTICS ================= -->
+\<h2 align="center">05 — FEATURED PROJECTS\</h2>
 
-<h2 align="center">◈ GITHUB STATISTICS ◈</h2>
+\<p align="center">A collection of projects, experiments, and practical implementations from my development journey.\</p>
 
-<div align="center">
+\<table width="100%">
+\<tr>
+\<td width="50%" valign="top">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=laibabuilds&show_icons=true&hide_border=true&bg_color=17151B&title_color=E6A9B5&icon_color=D98B9D&text_color=F0E5E8"/>
+### 🏦 Elite Trust Bank
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=laibabuilds&layout=compact&hide_border=true&bg_color=17151B&title_color=E6A9B5&text_color=F0E5E8"/>
+**Python Banking Management System**
 
-<br/><br/>
+A console-based banking application developed using Python. Built to practice programming fundamentals, functions, data handling, and object-oriented programming.
 
-<img width="75%" src="https://streak-stats.demolab.com?user=laibabuilds&hide_border=true&background=17151B&ring=E6A9B5&fire=D98B9D&currStreakLabel=E6A9B5&sideLabels=F0E5E8&dates=BDAAB0&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
+**Technologies:** Python, JSON
 
-</div>
+[View Repository →](https://github.com/laibabuilds/REPLACE-WITH-BANKING-REPOSITORY)
 
----
+\</td>
+\<td width="50%" valign="top">
 
-<!-- ================= CONTRIBUTION ACTIVITY ================= -->
+### 🐍 Python Journey
 
-<h2 align="center">✦ CONTRIBUTION OVERVIEW ✦</h2>
+**Python Learning Repository**
 
-<div align="center">
+A collection documenting my Python learning journey, covering concepts from beginner to advanced levels, with practical examples and programming exercises.
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=laibabuilds&bg_color=17151B&color=E6A9B5&line=D98B9D&point=FFFFFF&area=true&hide_border=true"/>
+**Technology:** Python
 
-</div>
+[View Repository →](https://github.com/laibabuilds/REPLACE-WITH-PYTHON-JOURNEY-REPOSITORY)
 
----
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
-<!-- ================= CONTRIBUTION SNAKE ================= -->
+### 🌐 Web Development Projects
 
-<h2 align="center">🐍 CONTRIBUTION SNAKE</h2>
+**Frontend Experiments**
 
-<div align="center">
+A space for developing responsive interfaces, exploring layouts, and practicing modern frontend development techniques.
 
-<img src="https://raw.githubusercontent.com/laibabuilds/laibabuilds/output/github-contribution-grid-snake.svg" alt="Contribution snake animation"/>
+**Technologies:** HTML, CSS, JavaScript
 
-</div>
+[Explore My Repositories →](https://github.com/laibabuilds?tab=repositories)
 
----
+\</td>
+\<td width="50%" valign="top">
 
-<!-- ================= FEATURED PROJECTS ================= -->
+### ⚛️ React Development
 
-<h2 align="center">⌘ FEATURED PROJECTS ⌘</h2>
+**React.js Practice**
 
-<table width="100%">
-<tr>
-<td width="100%" valign="t
+Exploring component-based development, reusable UI elements, and modern JavaScript frontend workflows.
 
-<sub>Repository link will be added when the project is published.</sub>
+**Technologies:** React.js, JavaScript
 
-</td>
-</tr>
-</table>
+[Explore My Repositories →](https://github.com/laibabuilds?tab=repositories)
 
-<div align="center">
-
-**MORE PROJECTS COMING SOON**
-
-Building, experimenting, and documenting my progress.
-
-</div>
+\</td> \</tr> \</table>
 
 ---
 
-<!-- ================= THE WAY I BUILD ================= -->
+\<h2 align="center">06 — GITHUB ANALYTICS\</h2>
 
-<h2 align="center">✦ THE WAY I BUILD ✦</h2>
+\<div align="center">
 
-<div align="center">
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=laibabuilds&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9BB9D8&icon_color=7397BD&text_color=DCE6F1&ring_color=7397BD](https://github-readme-stats.vercel.app/api?username=laibabuilds\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=9BB9D8\&icon_color=7397BD\&text_color=DCE6F1\&ring_color=7397BD)"/>
 
-| VALUE | WHAT IT MEANS TO ME |
-|:---|:---|
-| Curiosity | Always asking how things work |
-| Consistency | Learning a little every day |
-| Creativity | Exploring different approaches |
-| Practice | Turning knowledge into real skills |
-| Growth | Becoming better with every project |
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=laibabuilds&layout=compact&hide_border=true&bg_color=0D1117&title_color=9BB9D8&text_color=DCE6F1](https://github-readme-stats.vercel.app/api/top-langs/?username=laibabuilds\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=9BB9D8\&text_color=DCE6F1)"/>
 
-</div>
+\<br/>\<br/>
+
+\<img width="75%" src="[https://streak-stats.demolab.com?user=laibabuilds&hide_border=true&background=0D1117&ring=7397BD&fire=9BB9D8&currStreakLabel=9BB9D8&sideLabels=DCE6F1&dates=8493A7&currStreakNum=FFFFFF&sideNums=FFFFFF](https://streak-stats.demolab.com?user=laibabuilds\&hide_border=true\&background=0D1117\&ring=7397BD\&fire=9BB9D8\&currStreakLabel=9BB9D8\&sideLabels=DCE6F1\&dates=8493A7\&currStreakNum=FFFFFF\&sideNums=FFFFFF)"/>
+
+\</div>
 
 ---
 
-<!-- ================= CONNECT ================= -->
+\<h2 align="center">07 — CONTRIBUTION ACTIVITY\</h2>
 
-<h2 align="center">☏ LET'S CONNECT ☏</h2>
+\<div align="center">
 
-<div align="center">
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=laibabuilds&bg_color=0D1117&color=9BB9D8&line=7397BD&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Development%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=laibabuilds\&bg_color=0D1117\&color=9BB9D8\&line=7397BD\&point=FFFFFF\&area=true\&hide_border=true\&custom_title=My%20Development%20Activity)"/>
 
-<a href="https://github.com/laibabuilds">
-<img src="https://img.shields.io/badge/GitHub-laibabuilds-211B22?style=for-the-badge&logo=github&logoColor=F8E9E9"/>
-</a>
-
-<br/><br/>
-
-I'm always happy to connect with people who love technology, learning, and building things.
-
-</div>
+\</div>
 
 ---
 
-<!-- ================= FOOTER ================= -->
+\<h2 align="center">08 — CONTRIBUTION SNAKE\</h2>
 
-<div align="center">
+\<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9B5364,50:30232B,100:17151B&height=130&section=footer"/>
+\<img src="[https://raw.githubusercontent.com/laibabuilds/laibabuilds/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/laibabuilds/laibabuilds/output/github-contribution-grid-snake-dark.svg)" alt="GitHub contribution snake animation" width="100%"/>
 
-### `while (curious) { keep_learning(); keep_building(); }`
-
-**MADE WITH CURIOSITY • POWERED BY CONSISTENCY**
-
-</div>
+\</div>
 
 ---
 
-## 🐍 My GitHub Contributions
+\<h2 align="center">09 — BEYOND THE CODE\</h2>
 
-![Snake animation](https://raw.githubusercontent.com/laiba-builds/laiba-builds/output/github-contribution-grid-snake.svg)
+\<div align="center">
 
-![Snake animation Dark](https://raw.githubusercontent.com/laiba-builds/laiba-builds/output/github-contribution-grid-snake-dark.svg)
+| PRINCIPLE       | MY APPROACH                              |
+| :-------------- | :--------------------------------------- |
+| Curiosity       | Exploring how technology works           |
+| Creativity      | Finding different ways to solve problems |
+| Consistency     | Making progress through regular practice |
+| Problem Solving | Learning through challenges              |
+| Growth          | Improving with every project             |
+
+\</div>
+
+---
+
+\<h2 align="center">10 — LET'S CONNECT\</h2>
+
+\<div align="center">
+
+I'm always open to connecting with developers, exploring new opportunities, sharing knowledge, and learning from the developer community.
+
+\<br/>
+
+\<a href="[https://github.com/laibabuilds](https://github.com/laibabuilds)">
+\<img src="[https://img.shields.io/badge/GitHub-Profile-17243A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-17243A?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
+
+\<br/>\<br/>
+
+**Have an idea? Let's build something meaningful.**
+
+\</div>
+
+---
+
+\<div align="center">
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:42617F,50:17243A,100:080D18&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:42617F,50:17243A,100:080D18\&height=130\&section=footer)"/>
+
+### `while (learning) { keep_building(); keep_growing(); }`
+
+**DESIGNED WITH PURPOSE • BUILT WITH CURIOSITY**
+
+\<sub>© 2026 Laiba Shahzadi · Aspiring Software Developer\</sub>
+
+\</div>
